@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="Lwiiyo glyph on maize">
+  <title>Lwiiyo — Glyph on Maize</title>
+  <defs>
+    <style><![CDATA[@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@1,9..144,500&display=swap');]]></style>
+  </defs>
+  <rect width="400" height="400" fill="#E8B547"/>
+  <svg x="100" y="100" viewBox="0 0 200 200" width="200" height="200">
+    <text x="100" y="148" text-anchor="middle" font-family="Fraunces, 'Times New Roman', serif" font-style="italic" font-weight="500" font-size="200" fill="#11150F" style="font-variation-settings:'opsz' 144">i<tspan fill="#B5562D">i</tspan></text>
+  </svg>
+</svg>

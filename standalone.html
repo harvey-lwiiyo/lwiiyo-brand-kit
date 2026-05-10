@@ -1,0 +1,516 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lwiiyo · Brand Kit</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,400;1,9..144,500&family=Inter+Tight:wght@400;500&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#11150F;--paper:#F5F1E8;--pw:#E9E1CE;--cu:#B5562D;--cul:#D78054;--em:#1F4D3A;--in:#1B2A4E;--mz:#E8B547;--line:rgba(17,21,15,.12);--serif:"Fraunces","Times New Roman",serif;--sans:"Inter Tight",system-ui,sans-serif;--mono:"JetBrains Mono",ui-monospace,monospace}
+*,*::before,*::after{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:var(--sans);background:var(--paper);color:var(--ink);-webkit-font-smoothing:antialiased}
+.wrap{max-width:1160px;margin:0 auto;padding:0 40px}
+/* nav */
+nav{position:sticky;top:0;z-index:100;background:var(--paper);border-bottom:1px solid var(--line);padding:0 40px;height:56px;display:flex;align-items:center;justify-content:space-between}
+.nl{font-family:var(--serif);font-weight:300;font-size:26px;letter-spacing:-.03em;text-decoration:none;color:var(--ink)}
+.nl em{font-style:italic;color:var(--cu)}
+.nr{font-family:var(--mono);font-size:10px;letter-spacing:.18em;text-transform:uppercase;opacity:.45}
+/* hero */
+.hero{padding:80px 40px 64px;max-width:1160px;margin:0 auto;border-bottom:1px solid var(--line)}
+.eye{font-family:var(--mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--cu);margin:0 0 24px}
+h1{font-family:var(--serif);font-weight:300;font-variation-settings:"opsz" 144;font-size:clamp(48px,7vw,100px);line-height:.92;letter-spacing:-.04em;margin:0 0 28px}
+h1 em{font-style:italic;font-weight:400;color:var(--cu)}
+.lede{font-family:var(--serif);font-size:18px;font-weight:300;line-height:1.55;max-width:580px;margin:0 0 40px;opacity:.8}
+.stats{display:flex;gap:48px}
+.sn{font-family:var(--serif);font-style:italic;font-size:36px;letter-spacing:-.02em;color:var(--cu);display:block}
+.sl{font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;opacity:.5;display:block;margin-top:3px}
+/* section */
+.sec{padding:80px 0;border-bottom:1px solid var(--line)}
+.sec.alt{background:var(--pw)}
+.sh{display:grid;grid-template-columns:160px 1fr;gap:40px;margin-bottom:48px;align-items:start}
+.sn2{font-family:var(--mono);font-size:11px;letter-spacing:.18em;color:var(--cu);padding-top:8px;border-top:1px solid var(--ink);width:60px}
+.sn2 span{display:block;color:var(--ink);opacity:.45;margin-top:4px;font-size:10px}
+h2{font-family:var(--serif);font-weight:300;font-variation-settings:"opsz" 96;font-size:clamp(32px,4vw,56px);line-height:.98;letter-spacing:-.03em;margin:0 0 14px}
+h2 em{font-style:italic;font-weight:400;color:var(--cu)}
+.desc{font-size:14px;line-height:1.65;opacity:.7;max-width:500px;margin:0}
+/* strip */
+.strip{background:rgba(17,21,15,.06);border-radius:6px;padding:14px 20px;display:flex;align-items:center;gap:16px;margin-bottom:36px;flex-wrap:wrap}
+.stl{font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;opacity:.55;flex-shrink:0}
+.stlinks{display:flex;gap:14px;flex-wrap:wrap}
+.stlinks button{font-family:var(--mono);font-size:11px;letter-spacing:.06em;color:var(--cu);background:none;border:none;border-bottom:1px solid rgba(181,86,45,.4);padding:0 0 1px;cursor:pointer;transition:opacity .2s}
+.stlinks button:hover{opacity:.65}
+/* grids */
+.g2{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.g4{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.gstamp{display:grid;grid-template-columns:repeat(2,minmax(0,460px));gap:14px}
+.glk{display:grid;grid-template-columns:minmax(0,540px);gap:14px}
+/* card */
+.card{display:flex;flex-direction:column}
+.ld{display:flex;align-items:center;justify-content:center;overflow:hidden}
+.ld.wm{aspect-ratio:800/360}
+.ld.sq{aspect-ratio:1}
+.ld.lk{aspect-ratio:360/240}
+.ld svg{display:block;flex-shrink:0}
+.cf{display:flex;justify-content:space-between;align-items:center;padding:12px 0 0;gap:10px}
+.cn{font-size:13px;font-weight:500;display:block}
+.cs{font-family:var(--mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;opacity:.45;display:block;margin-top:2px}
+.ca{display:flex;gap:7px;flex-shrink:0}
+.btn{font-family:var(--mono);font-size:10px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;padding:8px 14px;border-radius:100px;cursor:pointer;transition:opacity .18s;display:inline-block;line-height:1;border:none}
+.btn:hover{opacity:.7}
+.btn:disabled{opacity:.35;cursor:default}
+.bs{background:var(--ink);color:var(--paper)}
+.bg{background:transparent;color:var(--ink);border:1px solid rgba(17,21,15,.25)!important}
+/* palette */
+.pal{display:grid;grid-template-columns:2fr 1fr 1fr 1fr 1fr 1fr;gap:10px}
+.sw{aspect-ratio:3/4;padding:16px;display:flex;flex-direction:column;justify-content:space-between}
+.sw.dk{color:var(--paper)}.sw.lt{color:var(--ink)}
+.swn{font-family:var(--serif);font-size:18px;line-height:1;letter-spacing:-.01em}
+.swr{font-family:var(--mono);font-size:9px;letter-spacing:.14em;text-transform:uppercase;opacity:.7;margin-top:3px}
+.swv{font-family:var(--mono);font-size:9px;letter-spacing:.04em;line-height:1.9;margin-top:auto}
+.swv div{display:flex;justify-content:space-between;border-top:1px solid currentColor;padding:3px 0;opacity:.7}
+/* type */
+.tr{display:grid;grid-template-columns:200px 1fr;gap:48px;padding:40px 0;border-top:1px solid var(--line)}
+.tr:last-child{border-bottom:1px solid var(--line)}
+.tfn{font-family:var(--serif);font-style:italic;font-size:26px;letter-spacing:-.01em;margin:0 0 12px}
+.tdt{font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;display:grid;grid-template-columns:1fr 1fr;gap:2px 10px;opacity:.55}
+.tdt dt{opacity:.7}.tdt dd{margin:0}
+/* footer */
+footer{background:var(--ink);color:var(--paper);padding:64px 40px 48px}
+.fi{max-width:1160px;margin:0 auto}
+.ft{display:flex;justify-content:space-between;align-items:flex-end;padding-bottom:36px;border-bottom:1px solid rgba(245,241,232,.18);margin-bottom:28px}
+.fw{font-family:var(--serif);font-weight:300;font-variation-settings:"opsz" 144;font-size:clamp(48px,7vw,88px);line-height:.92;letter-spacing:-.04em;margin:0}
+.fw em{font-style:italic;font-weight:400;color:var(--cul)}
+.fm{font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;opacity:.5;text-align:right;line-height:1.9}
+.fb{font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;opacity:.4;display:flex;justify-content:space-between}
+@media(max-width:880px){
+  .wrap,.hero,nav{padding-left:20px;padding-right:20px}
+  footer{padding:48px 20px 36px}
+  .sh{grid-template-columns:1fr;gap:16px;margin-bottom:32px}
+  .g2,.g4,.gstamp{grid-template-columns:1fr}
+  .pal{grid-template-columns:repeat(3,1fr)}
+  .tr{grid-template-columns:1fr;gap:20px}
+  .ft{flex-direction:column;gap:20px;align-items:flex-start}
+  .fm{text-align:left}
+  .stats{gap:28px}
+}
+@media(min-width:880px) and (max-width:1100px){
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .pal{grid-template-columns:repeat(3,1fr)}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="#" class="nl">Lwiiyo<em>.</em></a>
+  <span class="nr">Brand Kit · v1.0 · 2026</span>
+</nav>
+
+<div class="hero">
+  <p class="eye">Brand Assets · Logos · Typography · Color</p>
+  <h1>All logos,<br>every <em>colorway</em>.</h1>
+  <p class="lede">Download SVG for design tools, or export PNG at 3× for social and print. Every mark ships in its full range of color contexts. Click SVG to download the file, PNG to export a high-res raster.</p>
+  <div class="stats">
+    <div><span class="sn">13</span><span class="sl">SVG files</span></div>
+    <div><span class="sn">4</span><span class="sl">Logo directions</span></div>
+    <div><span class="sn">6</span><span class="sl">Color contexts</span></div>
+  </div>
+</div>
+
+<!-- §01 WORDMARKS -->
+<section class="sec">
+<div class="wrap">
+<div class="sh">
+  <div class="sn2">§ 01<span>Wordmarks</span></div>
+  <div>
+    <h2>Wordmarks — four<br><em>colorways</em>.</h2>
+    <p class="desc">The Fraunces light wordmark — the two italic i's in conversation, the copper dot of understanding. Minimum display size 96px.</p>
+  </div>
+</div>
+<div class="strip">
+  <span class="stl">Transparent bg</span>
+  <div class="stlinks">
+    <button onclick="dlSVG('lwiiyo-wordmark')">lwiiyo-wordmark.svg ↓</button>
+    <button onclick="dlSVG('lwiiyo-wordmark-reverse')">lwiiyo-wordmark-reverse.svg ↓</button>
+  </div>
+</div>
+<div class="g2">
+
+  <div class="card" data-f="lwiiyo-wordmark-on-paper">
+    <div class="ld wm" style="background:#F5F1E8">
+      <svg viewBox="0 0 720 160" style="width:82%">
+        <text x="360" y="118" text-anchor="middle" font-family="Fraunces,'Times New Roman',serif" font-weight="300" font-size="140" fill="#11150F" style="font-variation-settings:'opsz' 144">Lw<tspan font-style="italic" font-weight="400">i</tspan><tspan font-style="italic" font-weight="400" fill="#B5562D">i</tspan>yo<tspan fill="#B5562D">.</tspan></text>
+      </svg>
+    </div>
+    <div class="cf">
+      <div><span class="cn">Primary · Paper</span><span class="cs">For light backgrounds</span></div>
+      <div class="ca"><button class="btn bs" onclick="dlInlineSVG(this)">SVG</button><button class="btn bg" onclick="exportPNG(this)">PNG</button></div>
+    </div>
+  </div>
+
+  <div class="card" data-f="lwiiyo-wordmark-on-ink">
+    <div class="ld wm" style="background:#11150F">
+      <svg viewBox="0 0 720 160" style="width:82%">
+        <text x="360" y="118" text-anchor="middle" font-family="Fraunces,'Times New Roman',serif" font-weight="300" font-size="140" fill="#F5F1E8" style="font-variation-settings:'opsz' 144">Lw<tspan font-style="italic" font-weight="400">i</tspan><tspan font-style="italic" font-weight="400" fill="#D78054">i</tspan>yo<tspan fill="#D78054">.</tspan></text>
+      </svg>
+    </div>
+    <div class="cf">
+      <div><span class="cn">Reversed · Ink</span><span class="cs">For dark backgrounds</span></div>
+      <div class="ca"><button class="btn bs" onclick="dlInlineSVG(this)">SVG</button><button class="btn bg" onclick="exportPNG(this)">PNG</button></div>
+    </div>
+  </div>
+
+  <div class="card" data-f="lwiiyo-wordmark-on-copper">
+    <div class="ld wm" style="background:#B5562D">
+      <svg viewBox="0 0 720 160" style="width:82%">
+        <text x="360" y="118" text-anchor="middle" font-family="Fraunces,'Times New Roman',serif" font-weight="300" font-size="140" fill="#F5F1E8" style="font-variation-settings:'opsz' 144">Lwiiyo.</text>
+      </svg>
+    </div>
+    <div class="cf">
+      <div><span class="cn">Mono · Copper</span><span class="cs">Single color, campaign</span></div>
+      <div class="ca"><button class="btn bs" onclick="dlInlineSVG(this)">SVG</button><button class="btn bg" onclick="exportPNG(this)">PNG</button></div>
+    </div>
+  </div>
+
+  <div class="card" data-f="lwiiyo-wordmark-on-emerald">
+    <div class="ld wm" style="background:#1F4D3A">
+      <svg viewBox="0 0 720 160" style="width:82%">
+        <text x="360" y="118" text-anchor="middle" font-family="Fraunces,'Times New Roman',serif" font-weight="300" font-size="140" fill="#F5F1E8" style="font-variation-settings:'opsz' 144">Lw<tspan font-style="italic" font-weight="400">i</tspan><tspan font-style="italic" font-weight="400" fill="#E8B547">i</tspan>yo<tspan fill="#E8B547">.</tspan></text>
+      </svg>
+    </div>
+    <div class="cf">
+      <div><span class="cn">On Emerald</span><span class="cs">Maize accent</span></div>
+      <div class="ca"><button class="btn bs" onclick="dlInlineSVG(this)">SVG</button><button class="btn bg" onclick="exportPNG(this)">PNG</button></div>
+    </div>
+  </div>
+
+</div>
+</div>
+</section>
+
+<!-- §02 GLYPHS -->
+<section class="sec alt">
+<div class="wrap">
+<div class="sh">
+  <div class="sn2">§ 02<span>The glyph</span></div>
+  <div>
+    <h2>The <em>ii</em> glyph —<br>app icon, avatar.</h2>
+    <p class="desc">The two italic i's lifted from the wordmark — two minds in conversation. Works at 16px or 16 metres.</p>
+  </div>
+</div>
+<div class="strip">
+  <span class="stl">Transparent bg</span>
+  <div class="stlinks">
+    <button onclick="dlSVG('lwiiyo-glyph')">lwiiyo-glyph.svg ↓</button>
+  </div>
+</div>
+<div class="g4">
+
+  <div class="card" data-f="lwiiyo-glyph-primary">
+    <div class="ld sq" style="background:#F5F1E8">
+      <svg viewBox="0 0 200 200" style="width:60%">
+        <text x="100" y="148" text-anchor="middle" font-family="Fraunces,'Times New Roman',serif" font-style="italic" font-weight="500" font-size="200" fill="#11150F" style="font-variation-settings:'opsz' 144">i<tspan fill="#B5562D">i</tspan></text>
+      </svg>
+    </div>
+    <div class="cf">
+      <div><span class="cn">Glyph · Paper</span><span class="cs">Primary</span></div>
+      <div class="ca"><button class="btn bs" onclick="dlInlineSVG(this)">SVG</button><button class="btn bg" onclick="exportPNG(this)">PNG</button></div>
+    </div>
+  </div>
+
+  <div class="card" data-f="lwiiyo-glyph-on-copper">
+    <div class="ld sq" style="background:#B5562D">
+      <svg viewBox="0 0 200 200" style="width:60%">
+        <text x="100" y="148" text-anchor="middle" font-family="Fraunces,'Times New Roman',serif" font-style="italic" font-weight="500" font-size="200" fill="#F5F1E8" style="font-variation-settings:'opsz' 144">ii</text>
+      </svg>
+    </div>
+    <div class="cf">
+      <div><span class="cn">App Icon · Copper</span><span class="cs">Mono on brand surface</span></div>
+      <div class="ca"><button class="btn bs" onclick="dlInlineSVG(this)">SVG</button><button class="btn bg" onclick="exportPNG(this)">PNG</button></div>
+    </div>
+  </div>
+
+  <div class="card" data-f="lwiiyo-glyph-roundel">
+    <div class="ld sq" style="background:#11150F">
+      <svg viewBox="0 0 200 200" style="width:70%">
+        <circle cx="100" cy="100" r="92" fill="none" stroke="#F5F1E8" stroke-width="2"/>
+        <text x="100" y="138" text-anchor="middle" font-family="Fraunces,'Times New Roman',serif" font-style="italic" font-weight="500" font-size="160" fill="#F5F1E8" style="font-variation-settings:'opsz' 144">i<tspan fill="#D78054">i</tspan></text>
+      </svg>
+    </div>
+    <div class="cf">
+      <div><span class="cn">Roundel · Ink</span><span class="cs">Circle frame, reversed</span></div>
+      <div class="ca"><button class="btn bs" onclick="dlInlineSVG(this)">SVG</button><button class="btn bg" onclick="exportPNG(this)">PNG</button></div>
+    </div>
+  </div>
+
+  <div class="card" data-f="lwiiyo-glyph-on-maize">
+    <div class="ld sq" style="background:#E8B547">
+      <svg viewBox="0 0 200 200" style="width:60%">
+        <text x="100" y="148" text-anchor="middle" font-family="Fraunces,'Times New Roman',serif" font-style="italic" font-weight="500" font-size="200" fill="#11150F" style="font-variation-settings:'opsz' 144">i<tspan fill="#B5562D">i</tspan></text>
+      </svg>
+    </div>
+    <div class="cf">
+      <div><span class="cn">Glyph · Maize</span><span class="cs">Harvest ground</span></div>
+      <div class="ca"><button class="btn bs" onclick="dlInlineSVG(this)">SVG</button><button class="btn bg" onclick="exportPNG(this)">PNG</button></div>
+    </div>
+  </div>
+
+</div>
+</div>
+</section>
+
+<!-- §03 STAMPS -->
+<section class="sec">
+<div class="wrap">
+<div class="sh">
+  <div class="sn2">§ 03<span>Civic stamp</span></div>
+  <div>
+    <h2>The stamp — authority<br>with <em>warmth</em>.</h2>
+    <p class="desc">Used alongside Ministry of Education, school, or partner marks. The roundel encloses the glyph in a formal frame. Secondary usage only.</p>
+  </div>
+</div>
+<div class="gstamp">
+
+  <div class="card" data-f="lwiiyo-stamp-paper">
+    <div class="ld sq" style="background:#F5F1E8">
+      <svg viewBox="0 0 240 240" style="width:78%">
+        <circle cx="120" cy="120" r="110" fill="none" stroke="#11150F" stroke-width="1.2"/>
+        <circle cx="120" cy="120" r="92" fill="none" stroke="#11150F" stroke-width=".6"/>
+        <path id="tCA" d="M 30 120 A 90 90 0 0 1 210 120" fill="none"/>
+        <path id="bCA" d="M 30 120 A 90 90 0 0 0 210 120" fill="none"/>
+        <text font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" letter-spacing="3" fill="#11150F">
+          <textPath href="#tCA" startOffset="50%" text-anchor="middle">LWIIYO · LEARNING COMPANION</textPath>
+        </text>
+        <text font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" letter-spacing="3" fill="#11150F">
+          <textPath href="#bCA" startOffset="50%" text-anchor="middle">SADC · AFRICA · MMXXVI</textPath>
+        </text>
+        <text x="120" y="142" text-anchor="middle" font-family="Fraunces,'Times New Roman',serif" font-style="italic" font-weight="500" font-size="76" fill="#11150F" style="font-variation-settings:'opsz' 144">i<tspan fill="#B5562D">i</tspan></text>
+        <line x1="55" y1="120" x2="80" y2="120" stroke="#11150F" stroke-width="1"/>
+        <line x1="160" y1="120" x2="185" y2="120" stroke="#11150F" stroke-width="1"/>
+      </svg>
+    </div>
+    <div class="cf">
+      <div><span class="cn">Civic Stamp · Paper</span><span class="cs">Ministry · Partner · School</span></div>
+      <div class="ca"><button class="btn bs" onclick="dlInlineSVG(this)">SVG</button><button class="btn bg" onclick="exportPNG(this)">PNG</button></div>
+    </div>
+  </div>
+
+  <div class="card" data-f="lwiiyo-stamp-emerald">
+    <div class="ld sq" style="background:#1F4D3A">
+      <svg viewBox="0 0 240 240" style="width:78%">
+        <circle cx="120" cy="120" r="110" fill="none" stroke="#F5F1E8" stroke-width="1.2"/>
+        <circle cx="120" cy="120" r="92" fill="none" stroke="#F5F1E8" stroke-width=".6"/>
+        <path id="tCB" d="M 30 120 A 90 90 0 0 1 210 120" fill="none"/>
+        <path id="bCB" d="M 30 120 A 90 90 0 0 0 210 120" fill="none"/>
+        <text font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" letter-spacing="3" fill="#F5F1E8">
+          <textPath href="#tCB" startOffset="50%" text-anchor="middle">SMS · WHATSAPP · ANY PHONE</textPath>
+        </text>
+        <text font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" letter-spacing="3" fill="#F5F1E8">
+          <textPath href="#bCB" startOffset="50%" text-anchor="middle">GRADE 8 · 9 · 10 · 11 · 12</textPath>
+        </text>
+        <text x="120" y="142" text-anchor="middle" font-family="Fraunces,'Times New Roman',serif" font-style="italic" font-weight="500" font-size="76" fill="#F5F1E8" style="font-variation-settings:'opsz' 144">i<tspan fill="#E8B547">i</tspan></text>
+      </svg>
+    </div>
+    <div class="cf">
+      <div><span class="cn">Civic Stamp · Emerald</span><span class="cs">Education · Curriculum</span></div>
+      <div class="ca"><button class="btn bs" onclick="dlInlineSVG(this)">SVG</button><button class="btn bg" onclick="exportPNG(this)">PNG</button></div>
+    </div>
+  </div>
+
+</div>
+</div>
+</section>
+
+<!-- §04 LOCKUP -->
+<section class="sec alt">
+<div class="wrap">
+<div class="sh">
+  <div class="sn2">§ 04<span>Stacked lockup</span></div>
+  <div>
+    <h2>Stacked — for<br><em>square</em> formats.</h2>
+    <p class="desc">Glyph above wordmark above tagline. For square social formats, profile picture frames, print badges.</p>
+  </div>
+</div>
+<div class="glk">
+  <div class="card" data-f="lwiiyo-lockup-stacked">
+    <div class="ld lk" style="background:#F5F1E8">
+      <svg viewBox="0 0 360 240" style="width:72%">
+        <text x="180" y="96" text-anchor="middle" font-family="Fraunces,'Times New Roman',serif" font-style="italic" font-weight="500" font-size="100" fill="#11150F" style="font-variation-settings:'opsz' 144">i<tspan fill="#B5562D">i</tspan></text>
+        <line x1="140" y1="116" x2="220" y2="116" stroke="#11150F" stroke-width=".5" opacity=".3"/>
+        <text x="180" y="172" text-anchor="middle" font-family="Fraunces,'Times New Roman',serif" font-weight="300" font-size="56" fill="#11150F" style="font-variation-settings:'opsz' 144">Lwiiyo<tspan fill="#B5562D">.</tspan></text>
+        <text x="180" y="208" text-anchor="middle" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="9" letter-spacing="1.8" fill="#11150F" opacity=".5">LEARN · IN YOUR LANGUAGE · ON ANY PHONE</text>
+      </svg>
+    </div>
+    <div class="cf">
+      <div><span class="cn">Stacked Lockup · Paper</span><span class="cs">Glyph + Wordmark + Tagline</span></div>
+      <div class="ca"><button class="btn bs" onclick="dlInlineSVG(this)">SVG</button><button class="btn bg" onclick="exportPNG(this)">PNG</button></div>
+    </div>
+  </div>
+</div>
+</div>
+</section>
+
+<!-- §05 COLOR -->
+<section class="sec">
+<div class="wrap">
+<div class="sh">
+  <div class="sn2">§ 05<span>Palette</span></div>
+  <div>
+    <h2>Copper, paper,<br><em>green water</em>.</h2>
+    <p class="desc">Earth-deep ink, warm bone paper, a copper accent for urgency, and three secondaries from the river, the night sky, and the harvest.</p>
+  </div>
+</div>
+<div class="pal">
+  <div class="sw dk" style="background:#11150F"><div><div class="swn">Ink</div><div class="swr">Primary</div></div><div class="swv"><div><span>HEX</span><span>#11150F</span></div><div><span>RGB</span><span>17·21·15</span></div></div></div>
+  <div class="sw dk" style="background:#B5562D"><div><div class="swn">Copper</div><div class="swr">Accent</div></div><div class="swv"><div><span>HEX</span><span>#B5562D</span></div><div><span>RGB</span><span>181·86·45</span></div></div></div>
+  <div class="sw lt" style="background:#F5F1E8;border:1px solid rgba(17,21,15,.1)"><div><div class="swn">Paper</div><div class="swr">Neutral</div></div><div class="swv"><div><span>HEX</span><span>#F5F1E8</span></div><div><span>RGB</span><span>245·241·232</span></div></div></div>
+  <div class="sw dk" style="background:#1F4D3A"><div><div class="swn">Emerald</div><div class="swr">Secondary</div></div><div class="swv"><div><span>HEX</span><span>#1F4D3A</span></div><div><span>RGB</span><span>31·77·58</span></div></div></div>
+  <div class="sw dk" style="background:#1B2A4E"><div><div class="swn">Indigo</div><div class="swr">Secondary</div></div><div class="swv"><div><span>HEX</span><span>#1B2A4E</span></div><div><span>RGB</span><span>27·42·78</span></div></div></div>
+  <div class="sw lt" style="background:#E8B547"><div><div class="swn">Maize</div><div class="swr">Tertiary</div></div><div class="swv"><div><span>HEX</span><span>#E8B547</span></div><div><span>RGB</span><span>232·181·71</span></div></div></div>
+</div>
+</div>
+</section>
+
+<!-- §06 TYPOGRAPHY -->
+<section class="sec alt">
+<div class="wrap">
+<div class="sh">
+  <div class="sn2">§ 06<span>Typography</span></div>
+  <div>
+    <h2>Three voices,<br>one <em>teacher</em>.</h2>
+    <p class="desc">Fraunces asks the question. Inter Tight delivers the lesson. JetBrains Mono is the system voice — timestamps, metadata, the small machinery of delivery.</p>
+  </div>
+</div>
+<div class="tr">
+  <div>
+    <div class="tfn">Fraunces</div>
+    <dl class="tdt"><dt>Role</dt><dd>Display</dd><dt>Weights</dt><dd>300 / 400i</dd><dt>Use</dt><dd>Headlines·Q's</dd><dt>OpSz</dt><dd>96–144</dd><dt>Tracking</dt><dd>−2.5%</dd><dt>License</dt><dd>OFL·free</dd></dl>
+  </div>
+  <div>
+    <div style="font-family:var(--serif);font-weight:300;font-variation-settings:'opsz' 144;font-size:clamp(36px,4.5vw,72px);line-height:.92;letter-spacing:-.04em;margin:0 0 18px">What does <em style="font-style:italic;font-weight:400;color:var(--cu)">copper</em><br>have to do with this?</div>
+    <div style="font-family:var(--serif);font-size:18px;font-weight:300;line-height:1.5;opacity:.7">Subhead in italic for emphasis &amp; questions. Lede paragraph, light weight, generous leading.</div>
+  </div>
+</div>
+<div class="tr">
+  <div>
+    <div class="tfn">Inter Tight</div>
+    <dl class="tdt"><dt>Role</dt><dd>Body</dd><dt>Weights</dt><dd>400/500</dd><dt>Use</dt><dd>Lessons·UI</dd><dt>Tracking</dt><dd>0%</dd><dt>Min</dt><dd>14px</dd><dt>License</dt><dd>OFL·free</dd></dl>
+  </div>
+  <div>
+    <div style="font-size:clamp(28px,3.5vw,52px);line-height:1;letter-spacing:-.02em;margin:0 0 16px">Learn on any phone.</div>
+    <div style="font-size:14px;line-height:1.65;opacity:.7">Body copy. Plain, honest, calm. Sets cleanly at small sizes — a working font for working lessons.</div>
+  </div>
+</div>
+<div class="tr">
+  <div>
+    <div class="tfn">JetBrains Mono</div>
+    <dl class="tdt"><dt>Role</dt><dd>System</dd><dt>Weights</dt><dd>400/500</dd><dt>Use</dt><dd>SMS·Timestamps</dd><dt>Tracking</dt><dd>+14%</dd><dt>Always</dt><dd>UPPERCASE</dd></dl>
+  </div>
+  <div>
+    <div style="font-family:var(--mono);font-size:clamp(11px,1.4vw,16px);letter-spacing:.12em;text-transform:uppercase;line-height:1.8;margin:0 0 16px">SMS · 6534 · LWIIYO · GRADE 10 · MATH · 6:47 PM</div>
+    <div style="font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;opacity:.55">METADATA · LESSON 04 · DELIVERED 03 MAR 2026</div>
+  </div>
+</div>
+</div>
+</section>
+
+<footer>
+<div class="fi">
+  <div class="ft">
+    <p class="fw">Lwiiyo<em>.</em></p>
+    <div class="fm">An AI learning companion<br>Born in Lusaka · Built for the continent<br>Brand Kit · v1.0 · MMXXVI</div>
+  </div>
+  <div class="fb"><span>Made in Lusaka. Built for the continent.</span><span>13 SVG files</span></div>
+</div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<script>
+const FONTS = "@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;1,9..144,400;1,9..144,500&family=JetBrains+Mono:wght@400&display=swap');";
+
+/* Transparent/standalone SVGs not shown inline */
+const SVGS = {
+'lwiiyo-wordmark': `<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 160" width="720" height="160">
+  <defs><style><![CDATA[@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;1,9..144,400&display=swap');]]></style></defs>
+  <text x="360" y="118" text-anchor="middle" font-family="Fraunces,'Times New Roman',serif" font-weight="300" font-size="140" fill="#11150F" style="font-variation-settings:'opsz' 144">Lw<tspan font-style="italic" font-weight="400">i</tspan><tspan font-style="italic" font-weight="400" fill="#B5562D">i</tspan>yo<tspan fill="#B5562D">.</tspan></text>
+</svg>`,
+'lwiiyo-wordmark-reverse': `<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 160" width="720" height="160">
+  <defs><style><![CDATA[@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;1,9..144,400&display=swap');]]></style></defs>
+  <text x="360" y="118" text-anchor="middle" font-family="Fraunces,'Times New Roman',serif" font-weight="300" font-size="140" fill="#F5F1E8" style="font-variation-settings:'opsz' 144">Lw<tspan font-style="italic" font-weight="400">i</tspan><tspan font-style="italic" font-weight="400" fill="#D78054">i</tspan>yo<tspan fill="#D78054">.</tspan></text>
+</svg>`,
+'lwiiyo-glyph': `<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="400" height="400">
+  <defs><style><![CDATA[@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@1,9..144,500&display=swap');]]></style></defs>
+  <text x="100" y="148" text-anchor="middle" font-family="Fraunces,'Times New Roman',serif" font-style="italic" font-weight="500" font-size="200" fill="#11150F" style="font-variation-settings:'opsz' 144">i<tspan fill="#B5562D">i</tspan></text>
+</svg>`
+};
+
+function dlSVG(name) {
+  const content = SVGS[name];
+  if (!content) return;
+  _dl(new Blob([content], {type:'image/svg+xml'}), name + '.svg');
+}
+
+function dlInlineSVG(btn) {
+  const card = btn.closest('.card');
+  const display = card.querySelector('.ld');
+  const svgEl = display.querySelector('svg');
+  const name = card.dataset.f;
+  const bg = display.style.background;
+
+  const clone = svgEl.cloneNode(true);
+  clone.removeAttribute('style');
+  clone.setAttribute('xmlns', 'http://www.w3.org/2000/svg');
+
+  // Parse viewBox for background rect dimensions
+  const vb = clone.getAttribute('viewBox').split(' ').map(Number);
+
+  // Inject background rect
+  if (bg) {
+    const rect = document.createElementNS('http://www.w3.org/2000/svg', 'rect');
+    rect.setAttribute('width', vb[2]);
+    rect.setAttribute('height', vb[3]);
+    rect.setAttribute('fill', bg);
+    clone.insertBefore(rect, clone.firstChild);
+  }
+
+  // Add font import in defs
+  const defs = document.createElementNS('http://www.w3.org/2000/svg', 'defs');
+  const st = document.createElementNS('http://www.w3.org/2000/svg', 'style');
+  st.textContent = FONTS;
+  defs.appendChild(st);
+  clone.insertBefore(defs, clone.firstChild);
+
+  const str = '<?xml version="1.0" encoding="UTF-8"?>\n' + new XMLSerializer().serializeToString(clone);
+  _dl(new Blob([str], {type:'image/svg+xml'}), name + '.svg');
+}
+
+function _dl(blob, filename) {
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url; a.download = filename;
+  document.body.appendChild(a); a.click();
+  document.body.removeChild(a);
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
+
+async function exportPNG(btn) {
+  const card = btn.closest('.card');
+  const display = card.querySelector('.ld');
+  const name = card.dataset.f;
+  const orig = btn.textContent;
+  btn.textContent = '...'; btn.disabled = true;
+  try {
+    const canvas = await html2canvas(display, {scale:3, useCORS:true, logging:false});
+    _dl(await new Promise(r => canvas.toBlob(r, 'image/png')), name + '.png');
+  } catch(e) { alert('PNG export failed — try right-clicking the logo and saving.'); }
+  btn.textContent = orig; btn.disabled = false;
+}
+</script>
+</body>
+</html>

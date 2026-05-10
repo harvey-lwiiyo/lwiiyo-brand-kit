@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="480" height="480" role="img" aria-label="Lwiiyo civic stamp on paper">
+  <title>Lwiiyo — Civic Stamp on Paper</title>
+  <defs>
+    <style><![CDATA[@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@1,9..144,500&family=JetBrains+Mono:wght@400&display=swap');]]></style>
+  </defs>
+  <rect width="240" height="240" fill="#F5F1E8"/>
+  <circle cx="120" cy="120" r="110" fill="none" stroke="#11150F" stroke-width="1.2"/>
+  <circle cx="120" cy="120" r="92" fill="none" stroke="#11150F" stroke-width="0.6"/>
+  <path id="topCurveA" d="M 30 120 A 90 90 0 0 1 210 120" fill="none"/>
+  <path id="botCurveA" d="M 30 120 A 90 90 0 0 0 210 120" fill="none"/>
+  <text font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10" letter-spacing="3" fill="#11150F">
+    <textPath href="#topCurveA" startOffset="50%" text-anchor="middle">LWIIYO · LEARNING COMPANION</textPath>
+  </text>
+  <text font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10" letter-spacing="3" fill="#11150F">
+    <textPath href="#botCurveA" startOffset="50%" text-anchor="middle">SADC · AFRICA · MMXXVI</textPath>
+  </text>
+  <text x="120" y="142" text-anchor="middle" font-family="Fraunces, 'Times New Roman', serif" font-style="italic" font-weight="500" font-size="76" fill="#11150F" style="font-variation-settings:'opsz' 144">i<tspan fill="#B5562D">i</tspan></text>
+  <line x1="55" y1="120" x2="80" y2="120" stroke="#11150F" stroke-width="1"/>
+  <line x1="160" y1="120" x2="185" y2="120" stroke="#11150F" stroke-width="1"/>
+</svg>

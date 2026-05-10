@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="400" height="400" role="img" aria-label="Lwiiyo roundel on ink">
+  <title>Lwiiyo — Roundel on Ink</title>
+  <defs>
+    <style><![CDATA[@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@1,9..144,500&display=swap');]]></style>
+  </defs>
+  <rect width="200" height="200" fill="#11150F"/>
+  <circle cx="100" cy="100" r="92" fill="none" stroke="#F5F1E8" stroke-width="2"/>
+  <text x="100" y="138" text-anchor="middle" font-family="Fraunces, 'Times New Roman', serif" font-style="italic" font-weight="500" font-size="160" fill="#F5F1E8" style="font-variation-settings:'opsz' 144">i<tspan fill="#D78054">i</tspan></text>
+</svg>

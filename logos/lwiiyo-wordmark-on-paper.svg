@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" width="800" height="360" role="img" aria-label="Lwiiyo wordmark on paper">
+  <title>Lwiiyo — Primary on Paper</title>
+  <defs>
+    <style><![CDATA[@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;1,9..144,400&display=swap');]]></style>
+  </defs>
+  <rect width="800" height="360" fill="#F5F1E8"/>
+  <svg x="40" y="100" viewBox="0 0 720 160" width="720" height="160">
+    <text x="360" y="118" text-anchor="middle" font-family="Fraunces, 'Times New Roman', serif" font-weight="300" font-size="140" fill="#11150F" style="font-variation-settings:'opsz' 144">Lw<tspan font-style="italic" font-weight="400">i</tspan><tspan font-style="italic" font-weight="400" fill="#B5562D">i</tspan>yo<tspan fill="#B5562D">.</tspan></text>
+  </svg>
+</svg>

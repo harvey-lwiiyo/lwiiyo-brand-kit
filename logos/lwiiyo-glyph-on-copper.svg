@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="Lwiiyo app icon on copper">
+  <title>Lwiiyo — App Icon on Copper</title>
+  <defs>
+    <style><![CDATA[@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@1,9..144,500&display=swap');]]></style>
+  </defs>
+  <rect width="400" height="400" fill="#B5562D"/>
+  <svg x="100" y="100" viewBox="0 0 200 200" width="200" height="200">
+    <text x="100" y="148" text-anchor="middle" font-family="Fraunces, 'Times New Roman', serif" font-style="italic" font-weight="500" font-size="200" fill="#F5F1E8" style="font-variation-settings:'opsz' 144">ii</text>
+  </svg>
+</svg>

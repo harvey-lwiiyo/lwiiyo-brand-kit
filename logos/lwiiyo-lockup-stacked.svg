@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 220" width="600" height="440" role="img" aria-label="Lwiiyo stacked lockup">
+  <title>Lwiiyo — Stacked Lockup</title>
+  <defs>
+    <style><![CDATA[@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;1,9..144,500&family=JetBrains+Mono:wght@400&display=swap');]]></style>
+  </defs>
+  <rect width="300" height="220" fill="#F5F1E8"/>
+  <!-- Glyph ii -->
+  <text x="150" y="86" text-anchor="middle" font-family="Fraunces, 'Times New Roman', serif" font-style="italic" font-weight="500" font-size="85" fill="#11150F" style="font-variation-settings:'opsz' 144">i<tspan fill="#B5562D">i</tspan></text>
+  <!-- Separator line -->
+  <line x1="115" y1="110" x2="185" y2="110" stroke="#11150F" stroke-width="0.5" opacity="0.3"/>
+  <!-- Wordmark -->
+  <text x="150" y="158" text-anchor="middle" font-family="Fraunces, 'Times New Roman', serif" font-weight="300" font-size="48" fill="#11150F" style="font-variation-settings:'opsz' 144">Lwiiyo<tspan fill="#B5562D">.</tspan></text>
+  <!-- Tagline -->
+  <text x="150" y="188" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="7.5" letter-spacing="1.8" fill="#11150F" opacity="0.55">LEARN · IN YOUR LANGUAGE · ON ANY PHONE</text>
+</svg>
