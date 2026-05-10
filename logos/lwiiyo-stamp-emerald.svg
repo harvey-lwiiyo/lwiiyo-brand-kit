@@ -5,15 +5,23 @@
     <style><![CDATA[@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@1,9..144,500&family=JetBrains+Mono:wght@400&display=swap');]]></style>
   </defs>
   <rect width="240" height="240" fill="#1F4D3A"/>
+  <!-- Rings -->
   <circle cx="120" cy="120" r="110" fill="none" stroke="#F5F1E8" stroke-width="1.2"/>
   <circle cx="120" cy="120" r="92" fill="none" stroke="#F5F1E8" stroke-width="0.6"/>
-  <path id="topCurveB" d="M 30 120 A 90 90 0 0 1 210 120" fill="none"/>
-  <path id="botCurveB" d="M 30 120 A 90 90 0 0 0 210 120" fill="none"/>
-  <text font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10" letter-spacing="3" fill="#F5F1E8">
+  <!-- Text arcs at r=101 — sits in the ring between the two circles -->
+  <path id="topCurveB" d="M 19 120 A 101 101 0 0 1 221 120" fill="none"/>
+  <path id="botCurveB" d="M 221 120 A 101 101 0 0 1 19 120" fill="none"/>
+  <!-- Top arc text -->
+  <text font-family="'JetBrains Mono', ui-monospace, monospace" font-size="9.5" letter-spacing="2.5" fill="#F5F1E8">
     <textPath href="#topCurveB" startOffset="50%" text-anchor="middle">SMS · WHATSAPP · ANY PHONE</textPath>
   </text>
-  <text font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10" letter-spacing="3" fill="#F5F1E8">
+  <!-- Bottom arc text — path runs right-to-left so text reads correctly from outside -->
+  <text font-family="'JetBrains Mono', ui-monospace, monospace" font-size="9.5" letter-spacing="2.5" fill="#F5F1E8">
     <textPath href="#botCurveB" startOffset="50%" text-anchor="middle">GRADE 8 · 9 · 10 · 11 · 12</textPath>
   </text>
+  <!-- Decorative dots at 3 and 9 o'clock -->
+  <circle cx="19" cy="120" r="2" fill="#F5F1E8"/>
+  <circle cx="221" cy="120" r="2" fill="#F5F1E8"/>
+  <!-- Central glyph -->
   <text x="120" y="142" text-anchor="middle" font-family="Fraunces, 'Times New Roman', serif" font-style="italic" font-weight="500" font-size="76" fill="#F5F1E8" style="font-variation-settings:'opsz' 144">i<tspan fill="#E8B547">i</tspan></text>
 </svg>
